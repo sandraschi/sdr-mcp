@@ -1,7 +1,8 @@
 // Fleet API base: same-origin relative ("") by default so browser tabs on any
 // hostname (localhost, LAN, Tailscale) ride the vite proxy to the registry
 // backend (sdr-mcp 11119, see mcp-central-docs/operations/WEBAPP_PORTS.md).
-// Absolute URL only inside Tauri WebView. Registry single source of truth:
+// Absolute URL only inside Tauri WebView, where the installed app has its own
+// backend on 11310 (sdr-mcp-native). Registry single source of truth:
 // operations/WEBAPP_PORTS.md (frontend 11118, backend 11119, gnuradio 11223).
 declare global {
   interface Window {
@@ -19,4 +20,4 @@ function isTauri(): boolean {
   );
 }
 
-export const API_BASE: string = isTauri() ? "http://127.0.0.1:11119" : "";
+export const API_BASE: string = isTauri() ? "http://127.0.0.1:11310" : "";

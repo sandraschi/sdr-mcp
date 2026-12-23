@@ -3,7 +3,7 @@
     "install_dir": "%LOCALAPPDATA%\\SDR MCP",
     "operator_exe": "sdr-mcp-native.exe",
     "backend_process_names": ["sdr-mcp-native", "sdr-mcp-backend"],
-    "backend_port": 10892,
+    "backend_port": 11310,
     "health_path": "/api/v1/health",
     "diagnostics_path": "/api/v1/diagnostics",
     "feature_smoke_path": "/api/v1/system/info",

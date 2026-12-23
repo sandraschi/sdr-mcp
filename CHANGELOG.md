@@ -1,3 +1,10 @@
+## [Unreleased] - 2026-12-23
+
+### Changed
+- The installed app's backend port is now 11310 (was 11169, which the fleet registry gave to on-hypermind).
+  Registered as `sdr-mcp-native`. The frontend, the Tauri CSP and the installer smoke test config named other
+  ports (11119 and 10892), so the installed app could not reach its backend; all now use 11310.
+
 ## [Unreleased] — 2026-11-27
 
 ### Added
